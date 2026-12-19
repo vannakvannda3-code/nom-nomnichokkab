@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d70f64">
+  <title>នំបញ្ចុកទឹកប្រហុក ភូមិគាប - ម៉ឺនុយមុខម្ហូប</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="brand">
+        <span class="logo-icon">🍜</span>
+        <div>
+          <h1 class="brand-name">នំបញ្ចុកទឹកប្រហុក ភូមិគាប</h1>
+          <p class="brand-sub">រសជាតិដើមប្រចាំភូមិគាប • បើកលក់ 02:00pm - 07:00pm</p>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a href="https://maps.app.goo.gl/FvYrHTHCo5e4wwoB7" target="_blank" rel="noopener noreferrer" class="map-nav-btn" aria-label="បើកទីតាំងលើ Google Maps">📍 <span class="map-btn-text">ទីតាំងហាង</span></a>
+        <button id="theme-toggle" class="theme-toggle-btn" onclick="toggleTheme()" aria-label="ប្តូរផ្ទាំងងឹត ឬភ្លឺ">
+          <span id="theme-icon">🌙</span><span id="theme-text">ផ្ទាំងងឹត</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge">⭐ 4.9 (500+ វាយតម្លៃ)</span>
+        <a href="https://maps.app.goo.gl/FvYrHTHCo5e4wwoB7" target="_blank" rel="noopener noreferrer" class="badge badge-link">📍 ភូមិគាប សង្កាត់ទឹកថ្លា ក្រុងសិរីសោភ័ណ ខេត្តបន្ទាយមានជ័យ</a>
+      </div>
+      <h2>មុខម្ហូបក្នុងហាងនំបញ្ចុកទឹកប្រហុក​​ភូមិគាប</h2>
+      <p>បន្លែស្រស់ៗ បេះពីចំការ ត្រីស្រែស្រស់ៗ និងប្រហុកឆ្អិនល្អ គ្មានជាតិគីមី</p>
+      <div class="hero-actions">
+        <a href="https://maps.app.goo.gl/FvYrHTHCo5e4wwoB7" target="_blank" rel="noopener noreferrer" class="hero-map-btn">🗺️ មើលទីតាំងលើ Google Maps</a>
+      </div>
+      <p class="hero-contact">☎️ <strong>ទំនាក់ទំនង :</strong> 088 85 40 444 &amp; 088 81 81 854</p>
+      <p><strong>🙏សូមអរគុណចំពោះការគាំទ្ររបស់លោកអ្នក!</strong></p>
+    </div>
+  </section>
+
+  <div class="marquee-banner">
+    <div class="marquee-content">
+      <span>☎️ទំនាក់ទំនង : 088 85 40 444 &amp; 088 81 81 854 &nbsp;&nbsp;|&nbsp;&nbsp; Website នេះធ្វើសម្រាប់មើលមុខម្ហូបដែលមាននៅហាងប៉ុណ្ណោះ មិនអាចបញ្ជាទិញនៅលើ Website បានទេ!! &nbsp;&nbsp;|&nbsp;&nbsp; សូមអរគុណចំពោះការគាំទ្ររបស់លោកអ្នក!🙏</span>
+      <span>☎️ទំនាក់ទំនង : 088 85 40 444 &amp; 088 81 81 854 &nbsp;&nbsp;|&nbsp;&nbsp; Website នេះធ្វើសម្រាប់មើលមុខម្ហូបដែលមាននៅហាងប៉ុណ្ណោះ មិនអាចបញ្ជាទិញនៅលើ Website បានទេ!! &nbsp;&nbsp;|&nbsp;&nbsp; សូមអរគុណចំពោះការគាំទ្ររបស់លោកអ្នក!🙏</span>
+    </div>
+  </div>
+
+  <main class="container main-content">
+    <section class="menu-section">
+      <div class="sticky-controls">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="search-input" placeholder="ស្វែងរកមុខម្ហូប..." oninput="filterMenu()">
+        </div>
+        <div class="category-tabs" id="category-tabs">
+          <button class="cat-tab active" onclick="selectCategory('all', this)">ទាំងអស់</button>
+          <button class="cat-tab" onclick="selectCategory('popular', this)">ពេញនិយម</button>
+          <button class="cat-tab" onclick="selectCategory('nom', this)">នំបញ្ចុកទឹកប្រហុក</button>
+          <button class="cat-tab" onclick="selectCategory('extra', this)">មុខម្ហូបបន្ថែម</button>
+          <button class="cat-tab" onclick="selectCategory('drink', this)">ភេសជ្ជៈ</button>
+        </div>
+      </div>
+      <div id="menu-container" class="menu-container"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p class="footer-title">🍜 នំបញ្ចុកទឹកប្រហុក ភូមិគាប</p>
+      <p class="footer-info">⏰បើកលក់រៀងរាល់ថ្ងៃ៖ 02:00pm - 07:00pm • ភូមិគាប សង្កាត់ទឹកថ្លា ក្រុងសិរីសោភ័ណ ខេត្តបន្ទាយមានជ័យ</p>
+      <p class="footer-desc">👨‍💻បង្កើតដោយនិស្សិតឈ្មោះ <strong>វណ្ណៈ វ៉ាន់ដា</strong> (Vannak Vannda)</p>
+      <a href="https://maps.app.goo.gl/FvYrHTHCo5e4wwoB7" target="_blank" rel="noopener noreferrer" class="footer-map-link">📍 ចុចទីនេះដើម្បីមើលផែនទី (Google Maps)</a>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
