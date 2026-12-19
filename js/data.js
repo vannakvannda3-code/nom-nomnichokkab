@@ -15,5 +15,6 @@ const MENU_ITEMS = [
   { id: 12, name: "បុកមី", category: "extra", popular: true, price: 5000, desc: "បុកមីស្រស់ៗជាមួយបន្លែស្រស់ៗ។", image: "https://scontent.fpnh18-5.fna.fbcdn.net/v/t39.30808-6/897386541_971779346007024_4236061348080225339_n.jpg" },
   { id: 13, name: "ខ្យងស្រែចំហុយ", category: "extra", popular: true, price: 5000, desc: "ខ្យងស្រែចំហុយថ្មីៗ។", image: "https://scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/893597714_971779232673702_255003338969570995_n.jpg" },
   { id: 14, name: "ក្ដាមចំហុយ", category: "extra", popular: true, price: 3000, desc: "ក្ដាមចំហុយ ឈ្ងុយឆ្ងាញ។", image: "https://scontent.fpnh18-2.fna.fbcdn.net/v/t39.30808-6/895030371_971779299340362_106878491915041866_n.jpg" },
-  { id: 15, name: "បុកល្ហុង", category: "extra", popular: true, price: 5000, desc: "បុកល្ហុងឆ្ងាញ។", image: "https://scontent.fpnh18-5.fna.fbcdn.net/v/t39.30808-6/938918151_1011035098748115_6401724289226901884_n.jpg" }
+  { id: 15, name: "បុកល្ហុង", category: "extra", popular: true, price: 5000, desc: "បុកល្ហុងឆ្ងាញ។", image: "https://scontent.fpnh18-5.fna.fbcdn.net/v/t39.30808-6/938918151_1011035098748115_6401724289226901884_n.jpg" },
+  { id: 16, name: "នំបញ្ចុកទឹកប្រហុកភូមិគាប", category: "nom", popular: false, price: 20000, desc: "នំបញ្ចុកទឹកប្រហុកខាប់ឈ្ងុយ បន្ថែមត្រីអាំង ពងទាស្ងោរ ប្រហិតត្រី និងបន្លែស្រស់ៗមួយឈុតធំ។", image: "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6wjWrMgxRM3FvwLteSZ1P6CP13NuMoIMpg17iy_rYyn-82TjCzW1HiIpEMGs5SfzR0sytEAybgUjzIeXbDtvbHNRFDdaiHxMl9Jwlf-pap-5BtyJssxxFjNO55BMyfQpc4xBsG=s1360-w1360-h1020-rw" }
 ];
